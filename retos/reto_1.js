@@ -29,7 +29,7 @@ console.log(`Cajas completas: ${Math.floor(stock / 5)}`);
 console.log(`Cuadernos sueltos: ${stock % 5}`);
 console.log(`Envío gratis: ${envioGratis}`);
 
-/* Comentarios 
+/**Comentarios 
     "5" + 3 = "53" (Se concatena el número 3 al string "5")
     "5" * 3 = 15 (Se multiplica el string "5" por el número 3)
     "8500" === 8500 = false (Se compara un string con un número, son de tipos diferentes es comparacion estricta)
