@@ -10,6 +10,8 @@ let subtotal = precio * cantidad;
 let iva = Math.round(subtotal * 0.19);
 let total = subtotal + iva;
 
+const tipo = cantidad >= 10 ? "mayorista" : "al detal";
+
 console.log(`Producto: ${nombre}`);
 console.log(`Precio: $${precio}`);
 console.log(`Stock: ${stock}`);
@@ -36,3 +38,13 @@ console.log(`Envío gratis: ${envioGratis}`);
 console.log(`"5" + 3 = ${"5" + 3}`);
 console.log(`"5" * 3 = ${"5" * 3}`);
 console.log(`"8500" === 8500 = ${"8500" === 8500}`);
+
+if (cantidad >= 10) {
+  console.log("Mayorista");
+} else if (cantidad >= 5) {
+  console.log("Mediana");
+} else {
+  console.log("Detal");
+}
+
+console.log(`Tipo de cliente: ${tipo}`);
